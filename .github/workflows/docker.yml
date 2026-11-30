@@ -23,7 +23,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      BUNDLE_FROZEN: "true"
+      # no committed Gemfile.lock: frozen mode hard-requires one
+      BUNDLE_FROZEN: "false"
       # GB needs the SimSun/SimHei formulas, whose archives exceed
       # fontist's default 300 MB formula cap (fontist#569).
       FONTIST_FORMULA_SIZE_LIMIT: "2000"
@@ -37,7 +38,11 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
-          bundler-cache: true
+          # deployment mode (bundler-cache) hard-requires a lockfile
+          bundler-cache: false
+
+      - name: Bundle install (live resolution, no lock)
+        run: bundle install
 
       - name: Print Metanorma version
         run: bundle exec metanorma --version
