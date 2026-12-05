@@ -9,8 +9,8 @@ metanorma:
       - sources/rice.gb.local.zh.adoc
       - sources/rice.gb.sector.en.adoc
       - sources/rice.gb.sector.zh.adoc
-      - sources/rice.gb.social.en.adoc
-      - sources/rice.gb.social.zh.adoc
+      - sources/rice.gb.group.en.adoc
+      - sources/rice.gb.group.zh.adoc
       - sources/rice.gb.zh.adoc
   collection:
     organization: "Metanorma : Standards for standards"

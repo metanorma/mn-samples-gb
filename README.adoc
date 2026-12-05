@@ -76,7 +76,7 @@ There are 6 major types of standards in China, namely:
 * National standards
 * Local standards
 * Sector standards
-* Social standards
+* Group standards (团体标准)
 * Enterprise standards
 * Professional standards
 
@@ -141,23 +141,23 @@ See the https://github.com/metanorma/metanorma-model-gb/blob/master/models/gb-st
 * `rice.gb.sector.zh.adoc` markup source document for the Rice document as a China sector standard, in Simplified Chinese
 
 
-=== Societal standards
+=== Group standards
 
-Societal standards are standards developed by societal organizations.
-These organizations are government-affiliated organizations carrying
-a specific designation.
+Group standards (团体标准) are standards developed by a group — a society,
+association, federation or other organization that registers the standard
+under its own code.
 
 These are standards with a 4-character document identifier prefix. The
 prefix starts with "`T`", with a 3-character "`group code`" identifying
-the societal organization. "`T`" is an abbreviation of "`tuanbiao`",
-itself an abbreviation of "`tuanti biaozhun`" ("`group standard`" in Mandarin).
+the group. "`T`" is an abbreviation of "`tuan`", the first syllable of
+"`tuanti biaozhun`", the Chinese for "group standard".
 
 
-See the https://github.com/metanorma/metanorma-gb/issues/54[GB Social and Enterprise Standard Prefixes] for more information.
+See https://github.com/metanorma/metanorma-gb/issues/54 for the group and enterprise standard prefixes.
 
-* `rice.gb.social.en.adoc` markup source document for the Rice document as a China societal standard, in English
+* `rice.gb.group.en.adoc` markup source document for the Rice document as a Chinese group standard (团体标准), in English
 
-* `rice.gb.social.zh.adoc` markup source document for the Rice document as a China societal standard, in Simplified Chinese
+* `rice.gb.group.zh.adoc` markup source document for the Rice document as a Chinese group standard (团体标准), in Simplified Chinese
 
 
 === Enterprise standards
@@ -175,7 +175,7 @@ The prefix "`Q`" is an abbreviation of "`qibiao`",
 itself an abbreviation of "`qiye biaozhun`" ("`enterprise standard`" in Mandarin).
 
 
-See the https://github.com/metanorma/metanorma-gb/issues/54[GB Social and Enterprise Standard Prefixes] for more information.
+See https://github.com/metanorma/metanorma-gb/issues/54 for the group and enterprise standard prefixes.
 
 * `rice.gb.enterprise.en.adoc` markup source document for the Rice document as a China enterprise standard, in English
 

@@ -29,7 +29,7 @@
 :obsoletes-parts: clause 7-9, clause 11
 :iso-standard: ISO 17301-1:2016
 :equivalence: identical
-:scope: social
+:scope: group
 :mandate: recommended
 :topic: health-and-safety
 :prefix: T/T/ABC
@@ -38,7 +38,7 @@
 :published-date: 2018-08-10
 :implemented-date: 2019-02-10
 :sectnumlevels: 7
-:docfile: rice.gb.social.zh.adoc
+:docfile: rice.gb.group.zh.adoc
 :mn-document-class: gb
 :mn-output-extensions: xml,html,doc,rxl
 :local-cache-only:
