@@ -32,7 +32,7 @@
 :scope: group
 :mandate: recommended
 :topic: health-and-safety
-:prefix: T/T/ABC
+:prefix: T/ABC
 :issuer: Red Cross Society of China
 :issued-date: 2018-08-10
 :published-date: 2018-08-10

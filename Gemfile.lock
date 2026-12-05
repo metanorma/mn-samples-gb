@@ -403,7 +403,7 @@ GEM
       benchmark
       logger
     fuzzy_match (2.1.0)
-    gb-agencies (0.0.7)
+    gb-agencies (0.0.9)
     git (6.0.0)
       activesupport (>= 7.0.9)
       addressable (~> 2.9)
@@ -733,13 +733,11 @@ GEM
       pubid (~> 2.0.3)
       relaton (~> 3.1.1)
       sts (~> 0.6.15)
-    metanorma-gb (1.5.16)
+    metanorma-gb (1.5.21)
       gb-agencies (~> 0.0.4)
       htmlentities (~> 4.3.4)
-      isodoc (~> 3.7)
-      metanorma-iso (>= 3.4.2)
-      rhoella (~> 0.1)
-      rhoella-cldr (~> 0.1)
+      metanorma-iso (~> 3.5.50)
+      rhoella (~> 0.3.0)
     metanorma-generic (3.5.6)
       metanorma-standoc (~> 3.5.42)
     metanorma-iec (2.9.8)
@@ -1450,7 +1448,7 @@ CHECKSUMS
   fontist (3.0.46) sha256=10c44f7ebfb827d9ca00bddf2746db1047bf734522aea09c263a5955f1f7122d
   fractor (0.1.11) sha256=8d7bc3c65d95ace546e29d6887fccc61fd69fd0540256e58f0ed758fc6e7d3e2
   fuzzy_match (2.1.0) sha256=e97e25d0eaee48a5f77ed970d007c7b6ff3c6a6858303fead2d1986859204dfc
-  gb-agencies (0.0.7) sha256=6c363d9653fbb03a1e3ea2c3610439e986bee1d53af90ce18f26e8da0b742797
+  gb-agencies (0.0.9) sha256=136cce1e897a694c8d7acf03a9943e9bcca7ee1bd8ad26a293c7ff40f1febe21
   git (6.0.0) sha256=f5e8d15b4af7fcf28f9f8aeeeb858f9681eba90c1f2dc68d9f01f3192fb3d514
   glossarist (2.14.17) sha256=2424e0403a3d72be9feb0f0614c2a6d3cc5e67843b8f871eaa031f92b641baa9
   google-protobuf (4.36.2) sha256=2f8daff50ae14aad36ab0ccdcf284065fa71d726c444efe114e6db82ffe62494
@@ -1530,7 +1528,7 @@ CHECKSUMS
   metanorma-cli (1.19.0) sha256=21efb24aa43f692943144c6a1cd21815ea35bed39cd1044daf20fdbe96097b07
   metanorma-core (0.2.15) sha256=341992c5fdb6892807d342d50fea3a2edb3120c99b04083eab25bad9a0bbe4c9
   metanorma-document (0.5.29) sha256=61a3510a8617111ce199028044e3558b340bc4727f96c444c6cc31577a1dbf9f
-  metanorma-gb (1.5.16) sha256=3252907cdd0460f5359d93d0e3180e2ef92370b246f491a4a891c59a785a537e
+  metanorma-gb (1.5.21) sha256=cba4ab5565162538a6d6e06d59ea45d33ce40bb25afeb9c8d78034e868cc906d
   metanorma-generic (3.5.6) sha256=349028622c85c4cfcd120c8d6d9bf9bb29455274550be6b9d70b0449235da3ba
   metanorma-iec (2.9.8) sha256=e5587f9ee4fdaa18fc70aa3780c00fea622010d23a5b503068071e342e69b9f1
   metanorma-ieee (1.7.7) sha256=b13e6d5ad0c9721c95ce89dc545d2b7e211457b81ddb0ac2bb694b41ac0bfb54
